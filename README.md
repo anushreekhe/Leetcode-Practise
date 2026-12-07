@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0041-first-missing-positive) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0368-largest-divisible-subset) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0125-valid-palindrome) |
