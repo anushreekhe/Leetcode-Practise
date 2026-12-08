@@ -1,18 +1,22 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        map<int,int> mpp;
-        for(int i=0;i<nums.size();i++){
-            mpp[nums[i]]+=1;
+        unordered_map<int, int> mpp;
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            mpp[nums[i]]++;
         }
-        vector<pair<int, int>> v(mpp.begin(), mpp.end());
-        sort(v.begin(), v.end(), [](auto& a, auto& b) {
-            return a.second > b.second;
-        });
+       vector<vector<int>> b(n+1);
+       for (auto& entry : mpp) {
+            b[entry.second].push_back(entry.first);
+        }
         vector<int> ans;
-        for (int i = 0; i < k; i++)
-            ans.push_back(v[i].first);
-
+        for(int i=n;i>=1;i--){
+            for(int num : b[i]){
+                ans.push_back(num);
+                if(ans.size()==k) return ans;
+            }
+        }
         return ans;
     }
 };
