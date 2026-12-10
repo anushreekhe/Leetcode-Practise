@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0733-flood-fill](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0881-boats-to-save-people) |
 | [0994-rotting-oranges](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0994-rotting-oranges) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0033-search-in-rotated-sorted-array) |
 | [0300-longest-increasing-subsequence](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0300-longest-increasing-subsequence) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0875-koko-eating-bananas](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2333-minimum-sum-of-squared-difference) |
