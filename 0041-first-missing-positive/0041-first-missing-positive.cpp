@@ -4,8 +4,8 @@ public:
         int n=nums.size();
         for(int i=0;i<n;i++){
             int a=nums[i];
-            while(a>0 && a<n+1 && nums[a-1]!=a){
-                swap(nums[i],nums[a-1]);
+            while(a>0 && a<=n && nums[a-1]!=a){
+                swap(nums[a-1],nums[i]);
                 a=nums[i];
             }
         }
