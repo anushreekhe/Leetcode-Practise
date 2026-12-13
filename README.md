@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0115-distinct-subsequences) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0202-happy-number) |
 | [0368-largest-divisible-subset](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0368-largest-divisible-subset) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0412-fizz-buzz) |
 | [1260-shift-2d-grid](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2295-replace-elements-in-an-array) |
@@ -591,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0338-counting-bits](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0338-counting-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3644-maximum-k-to-sort-a-permutation) |
