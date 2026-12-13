@@ -11,12 +11,13 @@
  */
 class Solution {
 public:
-bool solve(TreeNode* node, long long minVal, long long maxVal) {
-        if (!node) return true;
-        if (node->val <= minVal || node->val >= maxVal) return false;
-        return solve(node->left, minVal, node->val) &&
-               solve(node->right, node->val, maxVal);
+
+    bool solve(TreeNode* root, long long minval, long long maxval){
+        if(!root) return true;
+        if(root->val<= minval || root->val>=maxval) return false;
+        return solve(root->left, minval, root->val) && solve(root->right, root->val,maxval);
     }
+
     bool isValidBST(TreeNode* root) {
         return solve(root, LLONG_MIN, LLONG_MAX);
     }
