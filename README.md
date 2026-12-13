@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0066-plus-one) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0056-merge-intervals) |
 | [0347-top-k-frequent-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0368-largest-divisible-subset) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -596,4 +598,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0692-top-k-frequent-words) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
