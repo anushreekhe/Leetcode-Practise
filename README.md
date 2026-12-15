@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0085-maximal-rectangle) |
+| [0143-reorder-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0143-reorder-list) |
 | [0173-binary-search-tree-iterator](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0173-binary-search-tree-iterator) |
 | [0739-daily-temperatures](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0856-score-of-parentheses) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0143-reorder-list) |
 | [0202-happy-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -524,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0021-merge-two-sorted-lists) |
 | [0044-wildcard-matching](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0044-wildcard-matching) |
+| [0143-reorder-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0206-reverse-linked-list) |
 | [0486-predict-the-winner](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0486-predict-the-winner) |
 | [1106-parsing-a-boolean-expression](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1106-parsing-a-boolean-expression) |
@@ -566,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0206-reverse-linked-list) |
 ## Bracket Sequences
 |  |
