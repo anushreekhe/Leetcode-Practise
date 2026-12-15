@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0202-happy-number) |
 | [0347-top-k-frequent-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0424-longest-repeating-character-replacement) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0173-binary-search-tree-iterator) |
 ## Iterator
 |  |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0206-reverse-linked-list) |
 ## Bracket Sequences
 |  |
@@ -641,4 +644,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0124-binary-tree-maximum-path-sum) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
