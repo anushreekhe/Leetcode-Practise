@@ -11,20 +11,21 @@
  */
 class Solution {
 public:
-int c=0;
-int inord(TreeNode* root, int k){
-        if (root == NULL) return -1;
 
-        int left = inord(root->left, k);
-        if (left != -1) return left;   // found in left subtree, propagate up
-
-        c++;
-        if (c == k) return root->val;
-
-        return inord(root->right, k);  // return this directly
+    void inord(TreeNode* root, int& k, int &ans){
+        if(!root) return;
+        inord(root->left,k,ans);
+        if(--k==0){
+            ans=root->val;
+            return;
+        }
+        inord(root->right,k,ans);
+      
     }
+
     int kthSmallest(TreeNode* root, int k) {
-       
-        return inord(root,k);
+        int ans=-1;
+        inord(root, k,ans);
+        return ans;
     }
 };
