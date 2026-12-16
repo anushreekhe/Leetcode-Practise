@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
 | ------- |
