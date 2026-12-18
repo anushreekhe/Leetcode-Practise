@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0202-happy-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0208-implement-trie-prefix-tree) |
 | [0347-top-k-frequent-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0125-valid-palindrome) |
 | [0132-palindrome-partitioning-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0132-palindrome-partitioning-ii) |
+| [0208-implement-trie-prefix-tree](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0208-implement-trie-prefix-tree) |
 | [0412-fizz-buzz](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0173-binary-search-tree-iterator) |
+| [0208-implement-trie-prefix-tree](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0208-implement-trie-prefix-tree) |
 | [0295-find-median-from-data-stream](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0295-find-median-from-data-stream) |
 ## Iterator
 |  |
@@ -668,6 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0208-implement-trie-prefix-tree) |
 | [0692-top-k-frequent-words](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0692-top-k-frequent-words) |
 ## Quicksort
 |  |
