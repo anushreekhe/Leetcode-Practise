@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0621-task-scheduler) |
+| [0645-set-mismatch](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0767-reorganize-string) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0621-task-scheduler) |
+| [0645-set-mismatch](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0645-set-mismatch) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0692-top-k-frequent-words) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0621-task-scheduler) |
+| [0645-set-mismatch](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0881-boats-to-save-people) |
@@ -666,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0338-counting-bits](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0338-counting-bits) |
+| [0645-set-mismatch](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/anushreekhe/Leetcode-Practise/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Fermat's Little Theorem
