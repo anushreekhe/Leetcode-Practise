@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0085-maximal-rectangle) |
@@ -570,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0494-target-sum) |
 ## Rolling Hash
 |  |
@@ -676,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0078-subsets) |
 | [0338-counting-bits](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anushreekhe/Leetcode-Practise/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
