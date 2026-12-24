@@ -459,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0368-largest-divisible-subset) |
 | [0412-fizz-buzz](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -742,4 +743,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anushreekhe/Leetcode-Practise/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
