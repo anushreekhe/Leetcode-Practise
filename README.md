@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0132-palindrome-partitioning-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0208-implement-trie-prefix-tree) |
 | [0412-fizz-buzz](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0412-fizz-buzz) |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0132-palindrome-partitioning-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0198-house-robber) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0494-target-sum) |
 ## Rolling Hash
