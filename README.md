@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0300-longest-increasing-subsequence) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0875-koko-eating-bananas](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0875-koko-eating-bananas) |
@@ -796,4 +797,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0037-sudoku-solver) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anushreekhe/Leetcode-Practise/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
